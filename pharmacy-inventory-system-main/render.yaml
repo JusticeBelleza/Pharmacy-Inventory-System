@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: nextjs-static
+    runtime: static
+    buildCommand: npm install; npm run build
+    staticPublishPath: out
+    pullRequestPreviewsEnabled: true # optional
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NEXT_PUBLIC_API_URL
+        value: https://pharm-inv-api.onrender.com/api/v1
